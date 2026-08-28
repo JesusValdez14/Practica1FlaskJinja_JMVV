@@ -1,0 +1,111 @@
+/* ESTILOS GENERALES */
+body {
+font-family: Arial, Helvetica, sans-serif;
+background-color: #f4f6f8;
+margin: 0;
+padding: 30px;
+}
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+max-width: 600px;
+margin: 50px auto;
+background-color: white;
+padding: 40px;
+border-radius: 10px;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+text-align: center;
+}
+/* TÍTULO */
+h1 {
+color: #333333;
+}
+/* ETIQUETA */
+label {
+display: block;
+font-weight: bold;
+margin-top: 25px;
+margin-bottom: 10px;
+}
+/* CAJA DE TEXTO */
+input {
+width: 100%;
+padding: 12px;
+font-size: 16px;
+border: 1px solid #cccccc;
+border-radius: 5px;
+box-sizing: border-box;
+}
+/* BOTÓN */
+button {
+width: 100%;
+margin-top: 20px;
+padding: 12px;
+font-size: 16px;
+background-color: #333333;
+color: white;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background-color: #555555;
+}
+/* ENLACES */
+a {
+display: inline-block;
+margin-top: 20px;
+text-decoration: none;
+}
+
+/* --- MEJORAS PARA LA SECCIÓN EXTRA --- */
+
+/* 1. Organizar los pasatiempos en dos columnas */
+.pasatiempos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    text-align: left;
+    background-color: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #eeeeee;
+}
+
+/* 2. Títulos de cada categoría */
+.categoria h3 {
+    margin-top: 0;
+    color: #555;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+    font-size: 16px;
+}
+
+/* 3. Arreglar el diseño de las casillas (checkboxes) */
+.categoria label {
+    display: flex;
+    align-items: center;
+    font-weight: normal;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.categoria input[type="checkbox"] {
+    width: auto; /* Evita que el checkbox ocupe el 100% de la pantalla */
+    margin-right: 10px;
+    margin-top: 0;
+    transform: scale(1.2); /* Los hace un poquito más grandes */
+}
+
+/* 4. Estilizar el área de texto (textarea) */
+textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    resize: vertical; /* Permite hacerla más grande solo hacia abajo */
+    margin-bottom: 15px;
+}
